@@ -1,0 +1,1461 @@
+{
+  "version": 1,
+  "baqara": [
+    {
+      "id": "baq_205_205",
+      "name": "أحمد الحذيفي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-hudhaifi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_6_6",
+      "name": "أحمد الحواشي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-hawashi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_252_252",
+      "name": "أحمد السويلم",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-suwailem/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_201_201",
+      "name": "أحمد الطرابلسي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-tarabulsi/r2/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_259_259",
+      "name": "أحمد النفيس",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-nufais/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_5_5",
+      "name": "أحمد بن علي العجمي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_256_256",
+      "name": "أحمد خليل شاهين",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-shaheen/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_265_265",
+      "name": "أحمد ديبان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-deeban/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_8_8",
+      "name": "أحمد صابر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-saber/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_137_137",
+      "name": "أحمد طالب بن حميد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-humaid/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_203_203",
+      "name": "أحمد عامر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-amer/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_278_289",
+      "name": "أحمد عيسى المعصراوي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-masarawi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_9_9",
+      "name": "أحمد نعينع",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ahmad-naina/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_10_10",
+      "name": "أكرم العلاقمي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/akram-alaqmi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_302_314",
+      "name": "أنس العمادي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/anas-emadi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21203_10925",
+      "name": "أيمن رشدي سويد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - المصحف المعلم",
+      "badge": "تلاوة",
+      "url": "https://server15.mp3quran.net/a-rushdi/Almusshaf-Al-Mo-lim/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_1_1",
+      "name": "إبراهيم الأخضر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ibrahim-akhdar/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_2_2",
+      "name": "إبراهيم الجبرين",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ibrahim-jibreen/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_164_164",
+      "name": "إبراهيم الجرمي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ibrahim-jormy/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_178_232",
+      "name": "إبراهيم الدوسري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ibrahim-dosari/r2/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21191_10911",
+      "name": "إبراهيم الشهري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ibrahim-shahri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_3_3",
+      "name": "إبراهيم العسيري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ibrahim-asiri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_12_12",
+      "name": "إدريس أبكر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_253_253",
+      "name": "إسلام صبحي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/islam-sobhi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_13_13",
+      "name": "الزين محمد أحمد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/zain-ahmad/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_15_15",
+      "name": "العشري عمران",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ashri-omran/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_254_254",
+      "name": "بدر التركي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/badr-turki/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_217_217",
+      "name": "بندر بليله",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/bandar-baleela/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_268_268",
+      "name": "بيشه وا قادر الكردي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/peshawa-kurdi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_17_17",
+      "name": "توفيق الصايغ",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/tawfeeq-sayegh/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_18_18",
+      "name": "جمال شاكر عبدالله",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/jamal-abdullah/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_181_181",
+      "name": "جمعان العصيمي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/jamaan-osaimi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21186_10908",
+      "name": "جنيد آدم عبدالله",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/junaid-abdullah/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_163_163",
+      "name": "حاتم فريد الواعر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/hatem-waer/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21183_10905",
+      "name": "حسن الدغريري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/hassan-daghriri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_286_299",
+      "name": "حسن صالح",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/hassan-saleh/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_162_162",
+      "name": "حسين آل الشيخ",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/hussain-sheikh/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_19_19",
+      "name": "حمد الدغريري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/hamad-daghriri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_20_20",
+      "name": "خالد الجليل",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21187_10909",
+      "name": "خالد الزيادي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-ziyadi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_247_247",
+      "name": "خالد الشارخ",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-sharekh/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_226_226",
+      "name": "خالد الغامدي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-ghamdi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21_21",
+      "name": "خالد القحطاني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-qahtani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_159_159",
+      "name": "خالد المهنا",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-mohanna/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_22_22",
+      "name": "خالد عبدالكافي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-abdulkafi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_283_295",
+      "name": "خالد كريم محمدي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalid-mohammadi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_24_24",
+      "name": "خليفة الطنيجي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/khalifa-tunaiji/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_25_25",
+      "name": "داود حمزة",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/dawood-hamza/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_230_230",
+      "name": "رامي الدعيس",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/rami-duais/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_221_221",
+      "name": "رعد محمد الكردي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_227_227",
+      "name": "رمضان شكور",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ramadan-shakoor/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_33_33",
+      "name": "زكي داغستاني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/zaki-daghistani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_35_35",
+      "name": "سامي الدوسري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/sami-dosari/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_30_30",
+      "name": "سعد الغامدي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_257_257",
+      "name": "سعد المقرن",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saad-muqrin/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_31_31",
+      "name": "سعود الشريم",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_285_298",
+      "name": "سلمان الصديق",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/salman-siddiq/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_240_240",
+      "name": "سلمان العتيبي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/salman-otaibi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_32_32",
+      "name": "سهل ياسين",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/sahl-yassin/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_282_294",
+      "name": "سيد أحمد هاشمي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/sayed-hashemi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_36_36",
+      "name": "سيد رمضان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/sayed-ramadan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_37_37",
+      "name": "شعبان الصياد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/shaban-sayyad/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_4_4",
+      "name": "شيخ أبو بكر الشاطري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_38_38",
+      "name": "شيرزاد عبدالرحمن طاهر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/shirzad-taher/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_39_39",
+      "name": "صابر عبدالحكم",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saber-abdulhakam/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_300_300",
+      "name": "صالح الشمراني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saleh-shamrani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_40_40",
+      "name": "صالح الصاهود",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saleh-sahood/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_290_306",
+      "name": "صالح القريشي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saleh-quraishi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_42_42",
+      "name": "صالح الهبدان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/saleh-habdan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_43_43",
+      "name": "صلاح البدير",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/salah-budair/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_44_44",
+      "name": "صلاح الهاشم",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/salah-hashim/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_46_46",
+      "name": "صلاح بو خاطر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/salah-bukhatir/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_160_160",
+      "name": "عادل الكلباني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/adel-kalbani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_48_48",
+      "name": "عادل ريان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/adel-rayyan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21201_10922",
+      "name": "عاصم اللحیدان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/asim-luhaidan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_136_136",
+      "name": "عبدالإله بن عون",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulelah-aoun/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_49_49",
+      "name": "عبدالبارئ الثبيتي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulbari-thubaiti/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_50_50",
+      "name": "عبدالبارئ محمد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulbari-muhammad/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_51_53",
+      "name": "عبدالباسط عبدالصمد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21148_10915",
+      "name": "عبدالبديع غيلان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulbadi-ghailan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_54_54",
+      "name": "عبدالرحمن السديس",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_135_135",
+      "name": "عبدالرحمن السويّد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulrahman-suwayid/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_287_302",
+      "name": "عبدالرحمن الشحات",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulrahman-shahat/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_225_225",
+      "name": "عبدالرحمن العوسي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulrahman-oosi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_236_236",
+      "name": "عبدالرحمن الماجد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulrahman-majed/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21193_10913",
+      "name": "عبدالرحمن بن عبدالرزاق البدر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulrahman-badr/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_64_258",
+      "name": "عبدالرشيد صوفي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulrasheed-sufi/r3/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_55_55",
+      "name": "عبدالعزيز الأحمد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulaziz-ahmad/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_79_282",
+      "name": "عبدالعزيز التركي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulaziz-turki/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_56_56",
+      "name": "عبدالعزيز الزهراني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulaziz-zahrani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_263_263",
+      "name": "عبدالعزيز العسيري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulaziz-asiri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_188_188",
+      "name": "عبدالغني عبدالله",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulghani-abdullah/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_304_316",
+      "name": "عبدالكريم الحازمي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulkareem-hazmi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_58_58",
+      "name": "عبدالله البعيجان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-buaijan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_244_244",
+      "name": "عبدالله الخلف",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-khalaf/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21136_10914",
+      "name": "عبدالله القرافي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-qarafi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_202_202",
+      "name": "عبدالله الكندري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-kandari/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_59_59",
+      "name": "عبدالله المطرود",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-matrood/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_243_243",
+      "name": "عبدالله الموسى",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-mousa/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_29_281",
+      "name": "عبدالله بخاري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-bukhari/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_60_60",
+      "name": "عبدالله بصفر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-basfar/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_61_61",
+      "name": "عبدالله خياط",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-khayyat/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_98_284",
+      "name": "عبدالله عبدل",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-abdal/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_62_62",
+      "name": "عبدالله عواد الجهني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-juhani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_63_63",
+      "name": "عبدالله غيلان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-ghailan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_267_267",
+      "name": "عبدالله كامل",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdullah-kamel/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_66_66",
+      "name": "عبدالمحسن الحارثي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulmohsen-harthi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_69_69",
+      "name": "عبدالمحسن العبيكان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulmohsen-obaikan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_68_68",
+      "name": "عبدالمحسن العسكر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulmohsen-askar/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_67_67",
+      "name": "عبدالمحسن القاسم",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulmohsen-qasim/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_70_70",
+      "name": "عبدالهادي أحمد كناكري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulhadi-kanakeri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_71_71",
+      "name": "عبدالودود حنيف",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulwadood-haneef/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_72_72",
+      "name": "عبدالولي الأركاني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/abdulwali-arkani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_216_216",
+      "name": "عثمان الأنصاري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/othman-ansari/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_74_74",
+      "name": "علي بن عبدالرحمن الحذيفي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ali-hudhaifi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_76_76",
+      "name": "علي جابر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ali-jaber/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_77_77",
+      "name": "علي حجاج السويسي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/ali-souissi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21196_10917",
+      "name": "عليجان قوري حمدان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/alijon-hamdan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_78_78",
+      "name": "عماد زهير حافظ",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/imad-hafez/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_260_260",
+      "name": "عمر الدريويز",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/omar-duraiwiz/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_288_303",
+      "name": "عيسى عمر سناكو",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/issa-sanankoua/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_281_293",
+      "name": "فؤاد الخامري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/fouad-khamiri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_81_81",
+      "name": "فارس عباد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/fares-abbad/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_83_83",
+      "name": "فهد الكندري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/fahad-kandari/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_84_84",
+      "name": "فواز الكعبي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/fawaz-kaabi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_301_307",
+      "name": "فيصل الهاجري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/faisal-hajri/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_139_139",
+      "name": "ماجد الزامل",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/majed-zamil/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_284_297",
+      "name": "مال الله عبدالرحمن الجابر",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/malallah-jaber/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_102_102",
+      "name": "ماهر المعيقلي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/maher-muaiqly/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_149_149",
+      "name": "ماهر شخاشيرو",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/maher-shakhashiro/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_109_320",
+      "name": "محمد أيوب",
+      "subtitle": "سورة البقرة • حفص عن عاصم - تلاوة مميزة",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r2/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_109_109",
+      "name": "محمد أيوب",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_250_250",
+      "name": "محمد البخيت",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-bukhait/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21197_10918",
+      "name": "محمد الزبيدي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-zubaidi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_106_106",
+      "name": "محمد الطبلاوي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-tablawi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21184_10906",
+      "name": "محمد الفقيه",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-faqih/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_107_107",
+      "name": "محمد اللحيدان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-luhaidan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_108_108",
+      "name": "محمد المحيسني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-muhaisni/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_150_150",
+      "name": "محمد المنشد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-monshed/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21181_340",
+      "name": "محمد برهجي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-burhaji/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_111_111",
+      "name": "محمد جبريل",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-jibreel/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_229_229",
+      "name": "محمد خليل القارئ",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-khalil/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21200_10921",
+      "name": "محمد ديبيروف",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_198_198",
+      "name": "محمد رشاد الشريف",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-shareef/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_110_110",
+      "name": "محمد صالح عالم شاه",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-shah/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_112_10924",
+      "name": "محمد صديق المنشاوي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - تسجيل عام 1387 هـ - 1967م",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_112_112",
+      "name": "محمد صديق المنشاوي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_115_115",
+      "name": "محمد عبدالكريم",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-abdulkareem/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_206_206",
+      "name": "محمد عثمان خان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muhammad-khan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_165_165",
+      "name": "محمود الرفاعي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-rifai/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21202_10923",
+      "name": "محمود حرفوش",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-harfoush/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_118_118",
+      "name": "محمود خليل الحصري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_277_277",
+      "name": "محمود عبدالحكم",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-abdulhakam/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_121_121",
+      "name": "محمود علي البنا",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mahmoud-banna/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_47_283",
+      "name": "مختار الحاج",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mukhtar-haj/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_123_123",
+      "name": "مشاري العفاسي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_125_125",
+      "name": "مصطفى إسماعيل",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mustafa-ismail/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_126_126",
+      "name": "مصطفى اللاهوني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mustafa-lahouni/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_127_127",
+      "name": "مصطفى رعد العزاوي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mustafa-azzawi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_197_197",
+      "name": "معيض الحارثي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/moeedh-harthi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_129_182",
+      "name": "مفتاح السلطني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/muftah-saltani/r3/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_245_245",
+      "name": "منصور السالمي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/mansour-salimi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_161_161",
+      "name": "موسى بلال",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/musa-bilal/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_248_248",
+      "name": "ناصر العصفور",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/nasser-asfour/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_86_86",
+      "name": "ناصر القطامي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_251_251",
+      "name": "ناصر الماجد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/nasser-majed/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_87_87",
+      "name": "نبيل الرفاعي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/nabil-rifai/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_271_271",
+      "name": "نذير المالكي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/nadhir-maliki/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_88_88",
+      "name": "نعمة الحسان",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/neama-hassan/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_280_292",
+      "name": "هاشم أبو دلال",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/hashim-abudalal/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_89_89",
+      "name": "هاني الرفاعي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/hani-rifai/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_255_255",
+      "name": "هيثم الجدعاني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/haitham-jadani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_273_273",
+      "name": "هيثم الدخين",
+      "subtitle": "سورة البقرة • حفص عن عاصم - تلاوة مميزة",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/haitham-dukhain/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_219_219",
+      "name": "وديع اليمني",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/wadee-yamani/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_92_92",
+      "name": "ياسر الدوسري",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yasser-dosari/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_94_94",
+      "name": "ياسر الفيلكاوي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yasser-faylakawi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_93_93",
+      "name": "ياسر القرشي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yasser-qurashi/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_152_152",
+      "name": "ياسر سلامة",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yasser-salama/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_96_96",
+      "name": "يحيى حوا",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yahya-hawwa/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_97_97",
+      "name": "يوسف الشويعي",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yousef-shoaey/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_21182_10904",
+      "name": "يوسف العيدروس",
+      "subtitle": "سورة البقرة • حفص عن عاصم - تلاوة مميزة",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yousef-aidarous/r1/002.mp3",
+      "enabled": true
+    },
+    {
+      "id": "baq_193_193",
+      "name": "يوسف بن نوح أحمد",
+      "subtitle": "سورة البقرة • حفص عن عاصم - مرتل",
+      "badge": "تلاوة",
+      "url": "https://cdn.mp3quran.net/audio/yousef-ahmad/r1/002.mp3",
+      "enabled": true
+    }
+  ]
+}
