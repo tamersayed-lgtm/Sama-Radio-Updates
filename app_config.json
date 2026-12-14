@@ -3,9 +3,15 @@
   "shareText": "حمّل تطبيق إذاعات القرآن الكريم:",
   "message": {
     "enabled": true,
-    "id": "m2",
+    "id": "m3",
     "title": "رسالة",
-    "text": "نسألكم الدعاء بارك الله فيكم",
-    "repeat": "once"
+    "text": "يوجد تحديث للتطبيق بمميزات واذاعات جديدة",
+    "repeat": "once",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "button": {
+      "text": "تحديث الآن",
+      "url": "https://play.google.com/store/apps/details?id=com.radioquran.sama"
+    }
   }
 }
