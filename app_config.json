@@ -1,21 +1,19 @@
 {
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.radioquran.sama",
   "shareText": "حمّل تطبيق إذاعات القرآن الكريم:",
+  "about": {
+    "text": "تطبيق للاستماع إلى إذاعات القرآن الكريم والإذاعات الإسلامية عبر البث المباشر، بواجهة بسيطة وسهلة الاستخدام، لتبقى قريبًا من كلام الله في أي وقت وأي مكان.",
+    "dua": "نسأل الله أن ينفع به ويجعله في ميزان حسناتنا جميعًا."
+  },
   "contact": {
-    "email": "",
-    "whatsapp": "201150244949"
+    "email": "Software.samsaf@gmail.com",
+    "whatsapp": ""
   },
   "message": {
     "enabled": true,
-    "id": "m202612150002",
-    "title": "تحديث جديد",
-    "text": "يوجد تحديث للتطبيق بمميزات واذاعات جديدة",
-    "repeat": "once",
-    "start": "2026-12-15",
-    "end": "2026-12-15",
-    "button": {
-      "text": "تحديث الآن",
-      "url": "https://play.google.com/store/apps/details?id=com.radioquran.sama"
-    }
+    "id": "m2",
+    "title": "رسالة",
+    "text": "نسألكم الدعاء بارك الله فيكم",
+    "repeat": "once"
   }
 }
